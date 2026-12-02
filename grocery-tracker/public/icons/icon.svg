@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#059669" />
+  <path
+    d="M116 144h44l36 176h176l34-128H190"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="218" cy="378" r="24" fill="#ffffff" />
+  <circle cx="354" cy="378" r="24" fill="#ffffff" />
+  <text
+    x="292"
+    y="272"
+    text-anchor="middle"
+    font-family="system-ui, sans-serif"
+    font-size="92"
+    font-weight="800"
+    fill="#d1fae5"
+  >₹</text>
+</svg>
